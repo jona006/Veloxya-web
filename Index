@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VELOXYA® — Diagnóstico y mantenimiento de motocicletas</title>
+  <style>
+    :root{
+      --black:#0e0e10; --dark:#151517; --gray:#2a2a2e;
+      --light:#e6e6e8; --accent:#c00018;
+    }
+    *{box-sizing:border-box} html,body{margin:0;background:var(--black);color:var(--light);font-family:system-ui,Segoe UI,Roboto,sans-serif}
+    header{border-bottom:4px solid var(--accent);padding:24px;text-align:center}
+    h1{margin:0;font-size:40px;letter-spacing:.08em}
+    nav{display:flex;gap:24px;justify-content:center;background:var(--dark);border-bottom:2px solid var(--gray);padding:12px}
+    nav a{color:var(--light);text-decoration:none;border-bottom:3px solid transparent}
+    nav a:hover{border-color:var(--accent)}
+    main{max-width:1000px;margin:0 auto;padding:20px}
+    section{padding:20px 0;border-bottom:2px solid var(--gray)}
+    h2{color:var(--accent);margin:0 0 8px}
+    .grid{display:grid;gap:12px}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .card{background:var(--dark);border:2px solid var(--gray);padding:14px}
+    .gallery{grid-template-columns:repeat(3,1fr)}
+    .gallery img{width:100%;height:160px;object-fit:cover;border:3px solid var(--accent)}
+    .btn{padding:10px 14px;border:3px solid var(--accent);background:transparent;color:var(--light);text-transform:uppercase;letter-spacing:.06em;cursor:pointer}
+    footer{border-top:4px solid var(--accent);padding:20px;text-align:center;color:#bdbdc0}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:12px;align-items:center}
+    .panel{border:3px solid var(--accent);padding:14px}
+    @media (max-width:800px){.hero{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>VELOXYA®</h1>
+    <p>Diagnóstico y mantenimiento exclusivo de motocicletas</p>
+  </header>
+
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#identidad">Identidad</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="panel">
+        <h2>Precisión técnica. Estética industrial.</h2>
+        <p>Intervención modular, trazabilidad y comunicación técnica clara. Cero soluciones genéricas.</p>
+        <div style="display:flex;gap:10px;margin-top:10px">
+          <button class="btn">Solicitar diagnóstico</button>
+          <button class="btn">Programar mantenimiento</button>
+        </div>
+      </div>
+      <div class="panel" role="img" aria-label="Logo técnico VELOXYA">
+        <svg width="100%" height="220" viewBox="0 0 600 220">
+          <rect x="10" y="10" width="580" height="200" fill="none" stroke="#c00018" stroke-width="3"/>
+          <circle cx="110" cy="110" r="54" fill="none" stroke="#c00018" stroke-width="8"/>
+          <path d="M230 160 L280 60 L330 160 Z" fill="none" stroke="#c00018" stroke-width="8"/>
+          <text x="370" y="125" fill="#e6e6e8" font-size="42" letter-spacing="4">VELOXYA®</text>
+        </svg>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <h2>Servicios</h2>
+      <div class="grid cards">
+        <div class="card"><strong>Diagnóstico avanzado</strong><p>Lecturas, pruebas y verificación visual con paneles técnicos.</p></div>
+        <div class="card"><strong>Mantenimiento especializado</strong><p>Protocolos modulares, piezas certificadas y registro de intervención.</p></div>
+        <div class="card"><strong>Paneles y materiales</strong><p>Diseño de paneles visuales y etiquetas técnicas.</p></div>
+        <div class="card"><strong>Branding técnico</strong><p>Aplicación de identidad brutalista en piezas y documentación.</p></div>
+      </div>
+    </section>
+
+    <section id="identidad">
+      <h2>Identidad VELOXYA®</h2>
+      <p>Brutalismo funcional y precisión modular. Todo refuerza lectura, decisión y ejecución.</p>
+      <ul>
+        <li><strong>Fundamentos:</strong> bloques rectos, contraste alto, jerarquía visual.</li>
+        <li><strong>Diferenciación:</strong> foco exclusivo en motos.</li>
+        <li><strong>Autoría:</strong> dirección técnica y de marca por Jonathan.</li>
+      </ul>
+    </section>
+
+    <section id="galeria">
+      <h2>Galería</h2>
+      <div class="grid gallery">
+        <img src="moto1.jpg" alt="Moto VELOXYA" />
+        <img src="panel1.jpg" alt="Panel técnico VELOXYA" />
+        <img src="panel2.jpg" alt="Etiqueta técnica VELOXYA" />
+      </div>
+      <p style="font-size:13px;color:#bdbdc0">Sustituye estas imágenes por tus paneles reales.</p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p><strong>Email:</strong> contacto@veloxya.com</p>
+      <p><strong>WhatsApp:</strong> +34 ••• ••• •••</p>
+      <p><strong>Ubicación:</strong> Andalucía, España</p>
+      <form class="grid" style="max-width:680px">
+        <input class="card" placeholder="Nombre" aria-label="Nombre" />
+        <input class="card" placeholder="Email" aria-label="Email" />
+        <textarea class="card" placeholder="Mensaje" rows="4" aria-label="Mensaje"></textarea>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 VELOXYA® — Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
